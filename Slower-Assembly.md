@@ -5,13 +5,19 @@ Most amount of soldering is the least expensive route cause you are requesting t
 Start by going to this link to the open source PCB file/editor: [coming soon]
 
 Once there, simply click the fabrication -> One Click Order PCB/SMT in the editor:
-[fab-01.jpg]
+![](https://raw.githubusercontent.com/drolsen/r2-periscope-lighting/master/assets/fab-01.jpg)
 This will prompt a dialog to click ok and proceed with generated files over to JLCPCB manufacturer for you automatically. 
-[fab-02.jpg]
+![](https://raw.githubusercontent.com/drolsen/r2-periscope-lighting/master/assets/fab-02.jpg)
 Once on the JLCPCB quote start page we have a series of options we want to check off, please confirm your order looks like this:
-[fab-03.jpg]
+![](https://raw.githubusercontent.com/drolsen/r2-periscope-lighting/master/assets/fab-03.jpg)
 
-Near the bottom is a rollout section called "SMT Assembly". Disable this option now by clicking the toggle button and finally add to order to your card / checkout.
+Near the bottom is a rollout section called "SMT Assembly". Leaving this rollout check on, and the options as follows:
+![](https://raw.githubusercontent.com/drolsen/r2-periscope-lighting/master/assets/fab-04.jpg)
+Proceed by clicking confirm now. The next page will allow you to define if top or bottom of PCB is where components will be mounted, leave default selected top as is and click continue.
+![](https://raw.githubusercontent.com/drolsen/r2-periscope-lighting/master/assets/fab-05.jpg)
+Next you will be shown a BOM list of the components you will be purchasing in bulk and the cost of each component. Leaving these options as they are, click continue.
+![](https://raw.githubusercontent.com/drolsen/r2-periscope-lighting/master/assets/fab-06.jpg)
+Last you will be shown a complete total of both PCB manufacturing cost and surface mount cost with an available "Send to card" button. As of 3/23/2022 you are looking at a cost of 125$ USD (plus shipping) to have X5 boards. Click "Send to cart" and proceed with checkout / payment.
 
 ## Assembly (Please read entirely before assembly)
 ## PCB Code Upload
