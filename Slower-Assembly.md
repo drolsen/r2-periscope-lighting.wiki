@@ -25,10 +25,10 @@ You will need the following components to assemble x1 PCB:
 - 1x - R-Series Periscope housing
 
 Here is a BOM list of components:
-https://lighthouseleds.com/5mm-diffused-flat-top-led-red-ultra-bright.html
+https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=9141f42e8d
 
 RED round flat top LEDs found here:
-https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=9141f42e8d
+https://lighthouseleds.com/5mm-diffused-flat-top-led-red-ultra-bright.html
 
 ---------------------
 
