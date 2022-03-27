@@ -9,7 +9,7 @@ Once there, simply click the fabrication -> One Click Order PCB/SMT in the edito
 This will prompt a dialog to click ok and proceed with generated files over to JLCPCB manufacturer for you automatically. 
 ![](https://raw.githubusercontent.com/drolsen/r2-periscope-lighting/master/assets/fab-02.jpg)
 Once on the JLCPCB quote start page we have a series of options we want to check off, please confirm your order looks like this:
-![](https://raw.githubusercontent.com/drolsen/r2-periscope-lighting/master/assets/fab-03.jpg)
+![](https://raw.githubusercontent.com/drolsen/r2-periscope-lighting/master/assets/fab-03b.jpg)
 
 Near the bottom is a rollout section called "SMT Assembly". Leaving this rollout check on, and the options as follows:
 ![](https://raw.githubusercontent.com/drolsen/r2-periscope-lighting/master/assets/fab-04.jpg)
