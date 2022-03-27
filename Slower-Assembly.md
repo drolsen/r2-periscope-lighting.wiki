@@ -17,15 +17,18 @@ Now click "Save to card" button and proceed with checkout / payment..
 
 ## Assembly (Please read entirely before assembly)
 You will need the following components to assemble x1 PCB:
-- 17x - standard straight pin headers
+- 26x - 0.1uF SMS capacitors
+- 26x - 2020 RGB LEDs WS2812B
+- 9x - 150ohm SMS resisters
 - 6x - standard 90deg pin headers
 - 6x - Square 2mm x 7mm through hole RED LED
 - 3x - Round 5mm flat top red LEDs
+- 1x - Solder LO TEMP SOLDER PASTE
 - 1x - Arduino pro-mini (comes with 90deg pins for programming)
 - 1x - R-Series Periscope housing
 
 Here is a BOM list of components:
-https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=9141f42e8d
+https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=920aa3c293
 
 RED round flat top LEDs found here:
 https://lighthouseleds.com/5mm-diffused-flat-top-led-red-ultra-bright.html
