@@ -5,11 +5,11 @@ This is the more expensive option cause the PCB manufacturer will be doing all t
 Start by going to this link to the open source PCB file/editor: [coming soon]
 
 Once there, simply click the fabrication -> One Click Order PCB/SMT in the editor:
-[fab-01.jpg]
+![](/assets/fab-01.jpg)
 This will prompt a dialog to click ok and proceed with generated files over to JLCPCB manufacturer for you automatically. 
-[fab-02.jpg]
+![](/assets/fab-02.jpg)
 Once on the JLCPCB quote start page we have a series of options we want to check off, please confirm your order looks like this:
-[fab-03.jpg]
+![](/assets/fab-03.jpg)
 
 Near the bottom is a rollout section called "SMT Assembly". Leaving this rollout check on, and the options as follows:
 [fab-04.jpg]
