@@ -25,7 +25,7 @@ You will need the following components to assemble x1 PCB:
 - 3x - Round 5mm flat top red LEDs
 - 1x - Solder LO TEMP SOLDER PASTE
 - 1x - Arduino pro-mini (comes with 90deg pins for programming)
-- 1x - R-Series Periscope housing
+- 1x - R-Series Periscope housing (https://www.thingiverse.com/thing:3580234)
 
 Here is a BOM list of components:
 https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=920aa3c293
