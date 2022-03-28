@@ -1,5 +1,5 @@
-# Most amount of soldering assembly option
-Most amount of soldering is the least expensive route cause you are requesting the PCB manufacturer to not surface mount anything for you. Instead (along with blank PCBs) you are given a metal stencil that is used in conjunction with low temp solder and heat gun to surface mount self purchased components. This all before even assembling the sides together, mounting arduino and applying power.
+# Most cost effect assembly, but is the more complex option
+Most amount of soldering is the least expensive route cause you are requesting the PCB manufacturer to not surface mount anything for you. Instead (along with blank PCBs) you are given a metal stencil that is used in conjunction with low temp solder and heat gun to surface mount self purchased components. This all before even assembling the sides together, mounting Arduino and applying power.
 
 ## Purchasing PCBs
 Start by going to this link to the open source PCB file/editor: [coming soon]
