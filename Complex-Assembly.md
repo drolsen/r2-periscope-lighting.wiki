@@ -1,19 +1,26 @@
-# Most cost effect assembly, but is the more complex option
-Most amount of soldering is the least expensive route cause you are requesting the PCB manufacturer to not surface mount anything for you. Instead (along with blank PCBs) you are given a metal stencil that is used in conjunction with low temp solder and heat gun to surface mount self purchased components. This all before even assembling the sides together, mounting Arduino and applying power.
+Most amount of soldering is the least expensive route cause you are requesting the PCB manufacturer to not surface mount anything for you. Instead you are given a metal solder paste stencil (along with blank PCBs) that is used in conjunction with low temp solder to surface mount self purchased components to boards.
 
 ## Purchasing PCBs
-Start by going to this link to the open source PCB file/editor: [coming soon]
+Start by going to http://www.jlcpcb.com and make an account / be logged.
+
+Next open source PCB file/editor by clicking here: [coming soon]
 
 Once there, simply click the fabrication -> One Click Order PCB/SMT in the editor:
+
 ![](https://raw.githubusercontent.com/drolsen/r2-periscope-lighting/master/assets/fab-01.jpg)
+
 This will prompt a dialog to click ok and proceed with generated files over to JLCPCB manufacturer for you automatically. 
+
 ![](https://raw.githubusercontent.com/drolsen/r2-periscope-lighting/master/assets/fab-02.jpg)
+
 Once on the JLCPCB quote start page we have a series of options we want to check off, please confirm your order looks like this:
+
 ![](https://raw.githubusercontent.com/drolsen/r2-periscope-lighting/master/assets/fab-03b.jpg)
+
 Take note of the stencil options, you will need this stencil to do you own surface mounting of components.
 
 As of 3/23/2022 you are looking at a cost of 43$ USD (plus shipping) to have X5 boards. 
-Now click "Save to card" button and proceed with checkout / payment.. 
+Now click **"Save to card"** button and proceed with checkout / payment.. 
 
 ## Assembly (Please read entirely before assembly)
 You will need the following components to assemble x1 PCB:
