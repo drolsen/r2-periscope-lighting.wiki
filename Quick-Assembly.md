@@ -26,16 +26,19 @@ Leaving this rollout check on, and the options as follows:
 Proceed by clicking **confirm** now. 
 
 The next page will show you that required SMT BOM and CPL files are found and ready to proceed with quote. 
-Leave these settings as is and click **continue**:
+
+Leave these settings as is and click **next**:
 
 ![](https://raw.githubusercontent.com/drolsen/r2-periscope-lighting/master/assets/fab-05.jpg)
 
 Next you will be shown a BOM list of the components you will be purchasing in bulk and the cost of each component. 
-Leaving these options as they are, click **continue**:
+Leaving these options as they are, click **next**:
 
 ![](https://raw.githubusercontent.com/drolsen/r2-periscope-lighting/master/assets/fab-06.jpg)
 
-Last you will be shown a complete total of both PCB manufacturing cost and surface mount cost with an available "Send to card" button. As of 3/23/2022 you are looking at a cost of 125$ USD (plus shipping) to have X5 boards. Click "Send to cart" and proceed with checkout / payment.
+Last you will be shown a complete total of both PCB manufacturing cost and surface mount cost with an available "Save to card" button. 
+
+As of 3/23/2022 you are looking at a cost of 125$ USD (plus shipping) to have X5 boards. Click "Send to cart" and proceed with checkout / payment.
 
 ![](https://raw.githubusercontent.com/drolsen/r2-periscope-lighting/master/assets/fab-07.jpg)
 
