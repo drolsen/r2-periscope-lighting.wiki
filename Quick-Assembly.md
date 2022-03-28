@@ -1,4 +1,4 @@
-# Minimal amount of soldering assembly option
+# More expensive assembly, but is the fastest / least complex.
 This is the more expensive option cause the PCB manufacturer will be doing all the component surface mounting for you (RGB LED, capacitors, resistors) under a 7 design panelized setup, x5 board(s). This leaves you with only having to break out each housing sides (tops, bottom, back, front, left and right), solder pins on, mount Arduino and solder sides together.
 
 ## Purchasing PCBs
@@ -23,12 +23,17 @@ Last you will be shown a complete total of both PCB manufacturing cost and surfa
 
 You will need the following for a single light kit:
 
-- 17x - standard straight pin headers
-- 11x - standard 90deg pin headers
-- 6x - Square 2mm x 7mm leds (for front https://www.mouser.com/ProductDetail/749-R7HD)
-- 3x - Standard 5mm flat top red leds (for back https://lighthouseleds.com/5mm-diffused-flat-top-led-red-ultra-bright.html)
-- 1x - Arduino pro-mini (https://www.mouser.com/ProductDetail/474-DEV-11113)
+- 11x - Standard 90deg pin headers
+- 6x - Square 2mm x 7mm through hole RED LED
+- 3x - Round 5mm flat top red LEDs
+- 1x - Arduino pro-mini (comes with 90deg pins for programming)
 - 1x - R-Series Periscope housing (https://www.thingiverse.com/thing:3580234)
+
+Here is a BOM list of components: https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=733D52BD54
+
+RED round flat top LEDs found here: https://lighthouseleds.com/5mm-diffused-flat-top-led-red-ultra-bright.html
+
+---
 
 Start by breaking the PCBs at their perforated edges down into individual PCBs. Do a simple dry fit of all the PCBs ensuring that you have their orientations correct and the large pads where PCB faces meet can ultimately be soldered. If fitting seems tight, using a nail filer sand down the sides until fits snug.
 [fab-06.jpg]
