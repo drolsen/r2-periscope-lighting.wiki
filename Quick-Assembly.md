@@ -32,6 +32,7 @@ Leave these settings as is and click **next**:
 ![](https://raw.githubusercontent.com/drolsen/r2-periscope-lighting/master/assets/fab-05.jpg)
 
 Next you will be shown a BOM list of the components you will be purchasing in bulk and the cost of each component. 
+
 Leaving these options as they are, click **next**:
 
 ![](https://raw.githubusercontent.com/drolsen/r2-periscope-lighting/master/assets/fab-06.jpg)
