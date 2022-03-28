@@ -1,4 +1,4 @@
-# More expensive assembly, but is the fastest / least complex.
+# More expensive assembly, but is the fastest / least complex option.
 This is the more expensive option cause the PCB manufacturer will be doing all the component surface mounting for you (RGB LED, capacitors, resistors) under a 7 design panelized setup, x5 board(s). This leaves you with only having to break out each housing sides (tops, bottom, back, front, left and right), solder pins on, mount Arduino and solder sides together.
 
 ## Purchasing PCBs
