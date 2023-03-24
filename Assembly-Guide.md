@@ -6,12 +6,14 @@ Once you have your PCB's in hand its time to start assembling a kit.
 ## Components
 ![](https://github.com/drolsen/r2-periscope-lighting/blob/master/assets/336858418_887466352534189_1731890954181260684_n.jpg)
 
-- 6x Square RED LEDs
-- 3x Round RED LEDs
-- 22x Small 2mm Pitch 90 degree pin headers
-- 11x Standard 2.5mm Pitch 90 Degree pin headers
-- 17x Standard 2.5mm Pitch Straight pin headers (broken down to individual pins)
-- 1x Arduino Pro Mini
+You will need the following:
+
+- 11x standard 2.54mm pitch 90 degree pin headers (https://www.amazon.com/Uxcell-a15062500ux0349-Single-40-pin-Breadboard/dp/B01461DQ6S/+right+angle%2Cindustrial%2C138&sr=1-9)
+- 22x smaller 2mm pitch 90 degree pin headers (https://www.amazon.com/dp/B099J6SGN7)
+- 6x - Square 2mm x 7mm leds (for front https://www.mouser.com/ProductDetail/749-R7HD)
+- 3x - Standard 5mm flat top red leds (for back https://lighthouseleds.com/5mm-diffused-flat-top-led-red-ultra-bright.html)
+- 1x - Arduino pro-mini (https://www.amazon.com/gp/product/B00E87VWQW)
+- 1x - R-Series Periscope housing (https://www.thingiverse.com/thing:3580234)
 
 ## Tools
 - Soldering Iron
