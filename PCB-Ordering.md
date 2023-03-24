@@ -1,0 +1,1 @@
+This guide will step you through the purchasing of lighting PCBs
