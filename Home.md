@@ -4,5 +4,9 @@
 All required guides can be found in the wiki menu on this page and any other wiki page.
 I recommend you read all guides prior to ordering and especially before assembly as there are a few steps if not done correctly will require a lot of work to undo.
 
-If you have any [issues](https://github.com/drolsen/r2-periscope-lighting/issues), feel free to use the repo's issue page to send me an issue and I'll get back to you as soon as possible.
+- [Ordering Guide](https://github.com/drolsen/r2-periscope-lighting/wiki/Ordering-PCBs)
+- [Assembly Guide](https://github.com/drolsen/r2-periscope-lighting/wiki/Assembly-Guide)
+- [Code & Communication Guide](https://github.com/drolsen/r2-periscope-lighting/wiki/Code-and-Communication-Guide)
+
+If you have any [questions or issues](https://github.com/drolsen/r2-periscope-lighting/issues), feel free to use the repo's [issues](https://github.com/drolsen/r2-periscope-lighting/issues) page to send me an issue and I'll get back to you as soon as possible.
 
