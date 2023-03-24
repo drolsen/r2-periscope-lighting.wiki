@@ -1,4 +1,5 @@
 Once you have your PCB's in hand its time to start assembling a kit. 
+
 **PLEASE READ THE WHOLE GUIDE BEFORE YOU START!**
 ![](https://github.com/drolsen/r2-periscope-lighting/blob/master/assets/336650088_955661678923347_95887453174213963_n.jpg?raw=true)
 
