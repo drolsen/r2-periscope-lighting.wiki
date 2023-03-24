@@ -1,0 +1,1 @@
+This guide will step you through in creating additional diffuse for lights.
