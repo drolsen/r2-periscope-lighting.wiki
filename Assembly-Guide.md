@@ -40,12 +40,11 @@ Ok, once you have soldered all the pins onto the pro mini, lift the pro mini and
 Great, now using some needle-nose plyers, start carefully pulling off the black plastic standoffs under each newly soldered pin:
 ![](https://github.com/drolsen/r2-periscope-lighting/blob/master/assets/337509834_1648580835579013_2345284703102061359_n.jpg)
 
-
 Once done removing plastic standoffs, grab 4x 2.5mm pitch 90 degree pin headers and solder on the programing pins for our arduino.
 You want pins for RX, TX, GND, VCC pins here:
 ![](https://github.com/drolsen/r2-periscope-lighting/blob/master/assets/336953458_753239979686228_8079525611871128589_n.jpg)
 ![](https://github.com/drolsen/r2-periscope-lighting/blob/master/assets/336648805_155341664117025_7592663786943222012_n.jpg)
-
+(note pictures show 5 pins, but latest version of PCBs actually calls for only 4 pins)
 
 Now that we have all the standoffs for each pin removed AND soldered on our programing pins, lets place the Arduino pro mini onto the back PCB again, but this time (without standoffs) it should slide all the way down leaving it much more flush with back PCB than before:
 ![](https://github.com/drolsen/r2-periscope-lighting/blob/master/assets/336629106_527774112630229_1906755230113006917_n.jpg)
