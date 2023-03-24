@@ -1,0 +1,1 @@
+This guide will step you through the assembly of the PCB.
