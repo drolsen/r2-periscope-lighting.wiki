@@ -21,7 +21,7 @@ Once you have your PCB's in hand its time to start assembling a kit.
 - Jumper Wires
 - Super Glue
 
-### Back PCB
+## Back PCB
 We will start by mounting our Arduino pro mini microcontroller to the back PCB.
 Take the 17 individual broken up 2.5mm pitch pin headers, and drop them into the back PCB through holes like so:
 ![](https://github.com/drolsen/r2-periscope-lighting/blob/master/assets/336646238_229451316157610_1500926734936999446_n.jpg)
@@ -57,7 +57,7 @@ Next, using more of the 2.5mm pitch 90 degree pin headers, we will solder in the
 And finally we give our back PCB a haircut (carefully as to not twist or bend pins while cutting):
 ![](https://github.com/drolsen/r2-periscope-lighting/blob/master/assets/336802224_611826760356297_9049021178184410833_n.jpg)
 
-### Side PCBs
+## Side PCBs
 Ok, next we will want to install our corner pin headers to our side PCBs.
 Using 2mm pitch 90 degree pin headers, breakout two rows of 5 pins, and two rows of 6 pins and solder them respectively onto the side PCBs like so:
 ![](https://github.com/drolsen/r2-periscope-lighting/blob/master/assets/337131278_3404263986559335_6530123598595243677_n.jpg)
@@ -65,7 +65,7 @@ Using 2mm pitch 90 degree pin headers, breakout two rows of 5 pins, and two rows
 
 **Its very important you pay very close attention to how I have the pins oriented in the picture above. One set has the longer sets going through the holes, while the other set has shorter legs. Please be mindful of this on both sides as it is very intentional and will mess alignment up when joining sides together if not done correctly!**
 
-### Front PCB
+## Front PCB
 Using our square RED LEDs and our front PCB, we want to layout a pattern like so:
 ![](https://github.com/drolsen/r2-periscope-lighting/blob/master/assets/336656577_208245721811248_5027375010276381382_n.jpg)
 
@@ -74,7 +74,7 @@ Typically the longer leg of the two is positive, while the shorter leg is negati
 
 Once you have this pattern completed in the correct polarity for each LED, I would recommend using a small rubber band for hair to hold the LEDs together as a group while you solder them onto the front PCB. If it helps, superglue to hold the pattern down to the front PCB also works, however while solder it will release fumes that will make chopping onions feel like a walk in the park.. so be careful!
 
-### Joining our PCB Sides
+## Joining our PCB Sides
 At this point we should now be ready to start building up the sides into our final "box" shape.
 I like to start by soldering the side PCBs to the back PCB like so:
 ![](https://github.com/drolsen/r2-periscope-lighting/blob/master/assets/330140581_1176772722986566_4878100854022843440_n.jpg)
@@ -89,5 +89,5 @@ I here as well used super glue to hold front in place while soldering add needed
 Give our PCB a final haircut (again carefully making sure you don't twist or bend pins as you cut):
 ![](https://github.com/drolsen/r2-periscope-lighting/blob/master/assets/336974737_1384300059000098_4011215609476208007_n.jpg)
 
-### Done!
+## Done!
 Now head over to code guide and seeing this in action!
