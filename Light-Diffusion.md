@@ -1,5 +1,5 @@
 ## Diffusing
-If after installing the lights you need additional help at diffusing hotspots from RGB pixels (Stubbs Helped): 
+If after installing the lights you need additional help at diffusing hotspots from RGB pixels (Stubbs was here): 
 
 ![](https://github.com/drolsen/r2-periscope-lighting/raw/master/assets/336652210_146992861645513_2133253247922061453_n.jpg)
 
