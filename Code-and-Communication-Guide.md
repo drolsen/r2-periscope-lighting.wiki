@@ -19,5 +19,5 @@ Both methods require you to make sure you have Pro-mini selected in Arduino IDE 
 ## Uploading
 Hold down the reset button of the Arduino pro-mini while the code is compiling; once you see it say "uploading" release the reset button and you should see code starting to upload. 
 
-## Code Options
+## Options
 If you haven't already seen, at the top of the `.ino` Arduino code file you downloaded, there are a bunch of options such as speeds, default mode, communication type, colors etec. Feel free to tweak the code to your liking and upload alterations till your hearts content.
