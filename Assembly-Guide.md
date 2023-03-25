@@ -8,7 +8,7 @@ Once you have your PCB's in hand its time to start assembling a kit.
 
 You will need the following:
 
-- 11x standard 2.54mm pitch 90 degree pin headers (https://www.amazon.com/Uxcell-a15062500ux0349-Single-40-pin-Breadboard/dp/B01461DQ6S/+right+angle%2Cindustrial%2C138&sr=1-9)
+- 11x - [Standard 2.54mm pitch 90 degree pin headers](https://www.amazon.com/Uxcell-a15062500ux0349-Single-40-pin-Breadboard/dp/B01461DQ6S/+right+angle%2Cindustrial%2C138&sr=1-9)
 - 22x - [smaller 2mm pitch 90 degree pin headers](https://www.amazon.com/dp/B099J6SGN7)
 - 6x - [Square 2mm x 7mm leds](https://www.mouser.com/ProductDetail/749-R7HD)
 - 3x - [Standard 5mm flat top red leds](https://lighthouseleds.com/5mm-diffused-flat-top-led-red-ultra-bright.html)
