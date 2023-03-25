@@ -22,6 +22,18 @@ You will need the following:
 - Needled-nose plyers
 - Jumper Wires
 - Super Glue
+- Metal File
+
+## Breaking out sides
+The PCB sides come on a single board ready for you to break out each side (front, back, left, right).
+![](https://github.com/drolsen/r2-periscope-lighting/blob/master/assets/336583348_1359087688268393_5020265776512630754_n.jpg)
+
+If you have not done so already, begin breaking out each side by pushing on the end of a side until it starts to twist and break away at the pre-designed perforated gaps.
+
+Once you have broke out each side, its time to clear up the edges of each one. Using our metal file, go slow and file away the remains of our breakout perforated edges:
+![](https://github.com/drolsen/r2-periscope-lighting/blob/master/assets/337326929_697354182076062_739278119979212391_n.jpg)
+
+After you are done cleaning up all the edges we can proceed with the assembly.
 
 ## Back PCB
 We will start by mounting our Arduino pro mini microcontroller to the back PCB.
