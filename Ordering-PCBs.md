@@ -39,7 +39,7 @@ Leaving these options as they are, click **next**:
 
 ![](https://raw.githubusercontent.com/drolsen/r2-periscope-lighting/master/assets/fab-06.jpg)
 
-Last you will be shown a complete total of both PCB manufacturing cost and surface mount cost with an available "Save to card" button. 
+Last you will be shown a complete total of both PCB manufacturing cost and surface mount cost with an available "Send to card" button. 
 
 Click "Send to cart" and proceed with checkout / payment.
 
