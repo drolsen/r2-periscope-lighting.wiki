@@ -1,13 +1,23 @@
-Its important to keep code upload and load power separate so we will first focus on uploading our code devoid of actually giving power to the bottom PCB's 5V/GND pins, but instead supply power to pro-mini alone as part of the code upload process. THESE TWO ARE DIFFERNT AND SHOULD NOT BE MIXED!
+## Congratulations!
+If you have made it to this point, you have successfully assembled a light kit are you are now ready to upload some code to it.
+To start, [go to the code folder](https://github.com/drolsen/r2-periscope-lighting/tree/master/PeriscopeLightsCode) and download a copy of the arduino `.ino` file.
 
-Reviewing the code, you have different options such as if sequences should be looped over, or retain a sequence until told to change, communication address etc. Make sure you read each option and are happy with your changes before we move onto uploading the code.
+Once you have the code file, its a matter of opening the code up in the Arduino IDE and ensuring you have installed the [Adafruit NeoPixel Library](https://github.com/adafruit/Adafruit_NeoPixel) to your local Arduino instance.
 
-Here is how to upload code using a USB to Serial module (FTDI adapter) with the pro-mini:
+Great you are now ready to start uploading!
 
-https://www.youtube.com/watch?v=tKCiNepc6_4
+## Connecting
+It is VERY important that you do not have power running to the 5V/GND pins next to ABC located on the back PCB, while also running power through the upload pins directly on the Arduino. Only one, or the other should be plugged in at any given time, never the same time.
 
-Here is how to upload code using another Arduno Mega or Uno instead (my preferred method):
+There are two ways to upload code to the Arduino pro-mini.
 
-https://www.youtube.com/watch?v=YPW29i6IIh0
+- [FTDI Adapter](https://www.youtube.com/watch?v=tKCiNepc6_4)
+- [Using Arduino Mega or Uno as a uploader](https://www.youtube.com/watch?v=YPW29i6IIh0)
 
-Both methods require you to hold down the reset button of the pro-mini prior to clicking upload to the code. Having clicked upload (while holding reset), you should see a message about code being compiled and then uploading; you want to release this reset button as soon as you see the code being uploaded, not while its being compiled.
+Both methods require you to make sure you have Pro-mini selected in Arduino IDE and correct port number.
+
+## Uploading
+Hold down the reset button of the Arduino pro-mini while the code is compiling; once you see it say "uploading" release the reset button and you should see code starting to upload. 
+
+## Code Options
+If you haven't already seen, at the top of the `.ino` Arduino code file you downloaded, there are a bunch of options such as speeds, default mode, communication type, colors etec. Feel free to tweak the code to your liking and upload alterations till your hearts content.
