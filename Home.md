@@ -1,4 +1,4 @@
-## Welcome to the periscope lighting kit guide's wiki.
+## Welcome to the periscope lighting kit's wiki.
 ![](https://github.com/drolsen/r2-periscope-lighting/raw/master/assets/336612819_212626751346607_8498144002809746139_n.jpg)
 
 All required guides can be found in the wiki menu on this page and any other wiki page.
