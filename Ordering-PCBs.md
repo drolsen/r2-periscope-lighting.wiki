@@ -1,5 +1,3 @@
-This is the more expensive option cause the PCB manufacturer will be doing all the component surface mounting for x4 panelized designs across x5 boards. This leaves builders with only having to break out each housing sides (tops, bottom, back, front, left and right), mount pins, mount Arduino and solder sides together.
-
 ## Purchasing PCBs
 Start by going to http://www.jlcpcb.com and make an account / be logged.
 
@@ -10,6 +8,13 @@ Next open source PCB file/editor by clicking here:
 Once there, simply click the **fabrication -> One Click Order PCB/SMT** in the editor:
 
 ![](https://raw.githubusercontent.com/drolsen/r2-periscope-lighting/master/assets/fab-01.jpg)
+
+You will be prompt about uncompleted connections, simply click "No, keep going": 
+
+![](https://raw.githubusercontent.com/drolsen/r2-periscope-lighting/master/assets/fab-01a.jpg)
+
+Next you will be prompt about doing an optional DRC (design rule check), click "No, continue to order":
+![](https://raw.githubusercontent.com/drolsen/r2-periscope-lighting/master/assets/fab-01b.jpg)
 
 This will prompt a dialog to click **"ok"** and proceed with generated files over to JLCPCB manufacturer for you automatically. 
 
@@ -27,17 +32,20 @@ Leaving this rollout check on, and the options as follows:
 
 Proceed by clicking **confirm** now. 
 
-The next page will show you that required SMT BOM and CPL files are found and ready to proceed with quote. 
+Next you will be taken to a larger view of the PCB in question, this step is ok to click "Next":
+![](https://raw.githubusercontent.com/drolsen/r2-periscope-lighting/master/assets/fab-04a.jpg)
 
+The next page will show you that required SMT BOM and CPL files are found and ready to proceed with quote. 
 Leave these settings as is and click **next**:
 
 ![](https://raw.githubusercontent.com/drolsen/r2-periscope-lighting/master/assets/fab-05.jpg)
 
-Next you will be shown a BOM list of the components you will be purchasing in bulk and the cost of each component. 
+Next will be a break down the BOM and components used:
+![](https://raw.githubusercontent.com/drolsen/r2-periscope-lighting/master/assets/fab-06a.jpg)
 
-Leaving these options as they are, click **next**:
-
+Normally you can click next without issue, however sometimes an economic component (cheaper) will not be available, and you might get a message like this:
 ![](https://raw.githubusercontent.com/drolsen/r2-periscope-lighting/master/assets/fab-06.jpg)
+Simply click "Switch to Standard", then "next"
 
 Last you will be shown a complete total of both PCB manufacturing cost and surface mount cost with an available "Send to card" button. 
 
