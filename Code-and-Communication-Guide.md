@@ -1,13 +1,14 @@
 ## Congratulations!
 If you have made it to this point, you have successfully assembled a light kit are you are now ready to upload some code to it.
-To start, [go to the code folder](https://github.com/drolsen/r2-periscope-lighting/tree/master/PeriscopeLightsCode) and download a copy of the arduino `.ino` file.
+To start, [go to the code folder](https://github.com/drolsen/r2-periscope-lighting/tree/master/PeriscopeLightsCode) and download a copy of the Arduino `.ino` file.
 
 Once you have the code file, its a matter of opening the code up in the Arduino IDE and ensuring you have installed the [Adafruit NeoPixel Library](https://github.com/adafruit/Adafruit_NeoPixel) to your local Arduino instance.
 
 Great you are now ready to start uploading!
 
-## Connecting
-It is VERY important that you do not have power running to the 5V/GND pins next to ABC located on the back PCB, while also running power through the upload pins directly on the Arduino. Only one, or the other should be plugged in at any given time, never the same time.
+## Connecting to Arduino
+It is **VERY** important that you do not have power running to the 5V/GND pins next to ABC located on the back PCB, while also running power through the upload pins directly on the Arduino. 
+**Only one, or the other should be plugged in at any given time, never the same time!!**
 
 There are two ways to upload code to the Arduino pro-mini.
 
@@ -22,23 +23,50 @@ Hold down the reset button of the Arduino pro-mini while the code is compiling; 
 ## Options
 If you haven't already seen, at the top of the `.ino` Arduino code file you downloaded, there are a bunch of options such as speeds, default mode, communication type, colors etec. Feel free to tweak the code to your liking and upload alterations till your hearts content.
 
-### Brightness
-Defines how bright you want the RGB leds to be. A max of 255 is full bright, 0 is off.
 
-### COMTYPE
-Defines if you will be sending commands to the lights using legacy ABC pins, or RX/TX pins.
-Note: If you are going to be using RX/TX communication, the light kit is anticipating a simple 1 - 9 number to change sequences. If you are using ABC pins, its expected a larger system for the lifter will be maintaining the grounding of these pins to change sequences.
+Option | Type | Description | Values
+--- | --- | --- | ---
+`MODE` | Byte | Defines which of the 8 lighting sequences you would like the light kit to use by default when starting up. | 1 through 10
+`COMTYPE` | Byte | Defines if you will be sending commands to the lights using legacy ABC pins, or RX/TX pins. | 0 for ABC, or 1 for RX/TX
+`BRIGHTNESS` | Int | Defines how bright you want the RGB leds to be. | 0 through 255
 
-### MODE
-Defines which of the 8 lighting sequences you would like the light kit to use by default when starting up.
+#### MODE
 * 1 = FullCycle 
-* 2 = FullOff 
-* 3 = ObiWanLights 
-* 4 = YodaLights 
+* 2 = FullOff
+* 3 = ObiWanLights
+* 4 = YodaLights
 * 5 = SithLights
-* 6 = SearchLights 
-* 7 = DagobahLights 
-* 8 = SparkelLights 
-* 9 = FullOn 
+* 6 = SearchLights
+* 7 = DagobahLights
+* 8 = SparkelLights
+* 9 = FullOn
 * 10 = COM Debug (Left, center and right sides will light up based on ABC pin grounding)
 
+#### COMTYPE
+
+Original IA periscope boards and newer uppity spinner boards use a ABC communication type that is a 8 bit binary solution where pulling down A, B or C pin down to ground requests one or another light sequence. Here is the pin grounding combinations if needed:
+
+A | B | C | Sequence
+--- | --- | --- | ---
+1 | 1 | 1 | Full Cycle
+1 | 1 | 0 | Full Off
+1 | 0 | 1 | ObiWan Lights
+1 | 0 | 0 | Yoda Lights
+0 | 1 | 1 | Sith Lights
+0 | 1 | 0 | Search Lights
+0 | 0 | 1 | Dagobah Lights
+0 | 0 | 0 | Sparkel Lights
+
+Alternative communication is RX/TX communication which allows you to send commands to the lights. Please note that when using RX/TX COMTYPE, the A and B pin on back PCB turns into RX & TX. Here is a list of RX/TX commands:
+
+Command | Sequence
+--- | ---
+:PL1 | Full Cycle
+:PL2 | Full Off
+:PL3 | ObiWan Lights
+:PL4 | Yoda Lights
+:PL5 | Sith Lights
+:PL6 | Search Lights
+:PL7 | Dagobah Lights
+:PL8 | Sparkel Lights
+:PL9 | Full On (Debug)
