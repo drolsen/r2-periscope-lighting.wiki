@@ -73,7 +73,6 @@ Now turning over the back PCB, you will want to finally solder the pins and Ardu
 
 Next, using more of the 2.5mm pitch 90 degree pin headers, we will solder in the remaining back PCB's pins found at the top (pins should be aiming down).
 ![](https://github.com/drolsen/r2-periscope-lighting/blob/master/assets/337606039_520542230283870_7820957651189155970_n.jpg)
-![](https://github.com/drolsen/r2-periscope-lighting/blob/master/assets/338565213_963474577975506_4495961062662704930_n.jpg)
 ![](https://github.com/drolsen/r2-periscope-lighting/blob/master/assets/336978709_178584938370956_5981600598084434066_n.jpg)
 
 These pins are for back RED LEDs and our main power / communication once done.
