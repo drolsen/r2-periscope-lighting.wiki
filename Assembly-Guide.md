@@ -152,5 +152,5 @@ Once you have all three round flat top RED LEDs with dampers installed in the ba
 ![](https://github.com/drolsen/r2-periscope-lighting/blob/master/assets/337053296_767745125006024_4273821033584691869_n.jpg)
 
 
-## Done!
+## Done
 [Now lets head over to the code guide and see this in atcion!](https://github.com/drolsen/r2-periscope-lighting/wiki/Code-and-Communication-Guide)
