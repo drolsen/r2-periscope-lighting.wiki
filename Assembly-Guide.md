@@ -113,7 +113,9 @@ Give our PCB a final haircut (again carefully making sure you don't twist or ben
 ![](https://github.com/drolsen/r2-periscope-lighting/blob/master/assets/336974737_1384300059000098_4011215609476208007_n.jpg)
 
 ## Protecting PCB & Spacers
-The front red square LEDS are taller than the front hole they will be sticking through. 
+The front red square LEDs are much longer than the front hole they will be sticking through. If light PCB is push all the way forward when in housing, these red square LEDs will stick out too far. Further more, and most importantly the front PCB has exposed pins that if it makes contact with metal housing, will short out very quick. We can solve both issues easy:
+
+### Spacers
 To retain a flush front with the red LEDs like so:
 ![](https://github.com/drolsen/r2-periscope-lighting/blob/master/assets/338622038_1027298345303575_6589060000439139115_n.jpg)
 
@@ -163,4 +165,4 @@ Once you have all three round flat top RED LEDs with dampers installed in the ba
 
 
 ## Done
-[Now lets head over to the code guide and see this in atcion!](https://github.com/drolsen/r2-periscope-lighting/wiki/Code-and-Communication-Guide)
+[Now lets head over to the code guide and see this in action!](https://github.com/drolsen/r2-periscope-lighting/wiki/Code-and-Communication-Guide)
