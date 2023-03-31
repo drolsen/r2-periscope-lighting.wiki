@@ -14,6 +14,9 @@ You will need the following:
 - 3x - [Standard 5mm flat top red leds](https://lighthouseleds.com/5mm-diffused-flat-top-led-red-ultra-bright.html)
 - 1x - [Arduino pro-mini](https://www.amazon.com/gp/product/B00E87VWQW)
 - 1x - [R-Series Periscope housing](https://www.thingiverse.com/thing:3580234)
+- 3x - [Female to Female Black 2" Jumper Wires](https://www.digikey.com/en/products/detail/pololu-corporation/3830/10451000)
+- 3x - [Female to Female Red 2" Jumper Wires](https://www.digikey.com/en/products/detail/pololu-corporation/3832/10451001)
+- 3x - [M3 Rubber Damper](https://www.amazon.com/dp/B071RP443J)
 
 ## Tools
 - Soldering Iron
@@ -23,6 +26,8 @@ You will need the following:
 - Jumper Wires
 - Super Glue
 - Metal File
+- Nail Clippers
+
 
 ## Breaking out sides
 The PCB sides come on a single board ready for you to break out each side (front, back, left, right).
@@ -66,7 +71,12 @@ Now that we have all the standoffs for each pin removed AND soldered on our prog
 Now turning over the back PCB, you will want to finally solder the pins and Arduino to this back PCB.
 ![](https://github.com/drolsen/r2-periscope-lighting/blob/master/assets/336676215_763743515095781_526933514709805942_n.jpg)
 
-Next, using more of the 2.5mm pitch 90 degree pin headers, we will solder in the remaining back PCB's pins found at the top (pins should be aiming down). These pins are for back RED LEDs and our main power / communication once done.
+Next, using more of the 2.5mm pitch 90 degree pin headers, we will solder in the remaining back PCB's pins found at the top (pins should be aiming down).
+![](https://github.com/drolsen/r2-periscope-lighting/blob/master/assets/337606039_520542230283870_7820957651189155970_n.jpg)
+![](https://github.com/drolsen/r2-periscope-lighting/blob/master/assets/338565213_963474577975506_4495961062662704930_n.jpg)
+![](https://github.com/drolsen/r2-periscope-lighting/blob/master/assets/336978709_178584938370956_5981600598084434066_n.jpg)
+
+These pins are for back RED LEDs and our main power / communication once done.
 
 And finally we give our back PCB a haircut (carefully as to not twist or bend pins while cutting):
 ![](https://github.com/drolsen/r2-periscope-lighting/blob/master/assets/336802224_611826760356297_9049021178184410833_n.jpg)
@@ -102,6 +112,20 @@ I here as well used super glue to hold front in place while soldering add needed
 
 Give our PCB a final haircut (again carefully making sure you don't twist or bend pins as you cut):
 ![](https://github.com/drolsen/r2-periscope-lighting/blob/master/assets/336974737_1384300059000098_4011215609476208007_n.jpg)
+
+## Protecting PCB & Spacers
+The front red square LEDS are taller than the front hole they will be sticking through. 
+To retain a flush front with the red LEDs like so:
+![](https://github.com/drolsen/r2-periscope-lighting/blob/master/assets/338622038_1027298345303575_6589060000439139115_n.jpg)
+
+I recommend some simple 3M foam tape and creating a spacer with it:
+![](https://github.com/drolsen/r2-periscope-lighting/blob/master/assets/337635398_736080121514694_4125993924179733837_n.jpg)
+
+Simply cutting 4 little squares, make two stacks on either side like the above photo. 
+Ensure that you make these squares cover up the solder points on the front as this will prevent any shorting out when applying power.
+
+Once PCB is placed in the periscope housing you should have the needed spacing and no power shorts with the metal housing:
+![](https://github.com/drolsen/r2-periscope-lighting/blob/master/assets/337102311_602154998597523_8643629842244105431_n.jpg)
 
 ## Done!
 Now head over to code guide and seeing this in action!
