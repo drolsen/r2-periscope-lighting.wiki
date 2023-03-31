@@ -6,10 +6,15 @@ Once you have the code file, its a matter of opening the code up in the Arduino 
 
 Great you are now ready to start uploading!
 
-## Connecting to Arduino
-It is **VERY** important that you do not have power running to the 5V/GND pins next to ABC located on the back PCB, while also running power through the upload pins directly on the Arduino. 
+## Connecting & Uploading
+### POWER WARNING!
+It is **VERY** important that you do not have power running to the 5V/GND pins next to ABC located on the back PCB, while also running power through the upload pins directly on the Arduino.
 **Only one, or the other should be plugged in at any given time, never the same time!!**
 
+For uploading code, we are only focused on the Arduino's uploading pins:
+![](https://github.com/drolsen/r2-periscope-lighting/raw/master/assets/336648805_155341664117025_93847598374509q8374_n.jpg)
+
+### Connection Types
 There are two ways to upload code to the Arduino pro-mini.
 
 - [FTDI Adapter](https://www.youtube.com/watch?v=tKCiNepc6_4)
