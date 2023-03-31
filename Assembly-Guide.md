@@ -127,23 +127,33 @@ Once PCB is placed in the periscope housing you should have the needed spacing a
 ![](https://github.com/drolsen/r2-periscope-lighting/blob/master/assets/337102311_602154998597523_8643629842244105431_n.jpg)
 
 ## Back LEDS
+Next lets prepare our flat round back LEDs for our housing and light kit.
+
+### Trimming Brims
 The back flat round RED LEDs come with a brim:
 ![](https://github.com/drolsen/r2-periscope-lighting/blob/master/assets/337684261_688680399613634_2446779014030799641_n.jpg)
 
 This brim will need to be trimmed off using some nail clippers:
 ![](https://github.com/drolsen/r2-periscope-lighting/blob/master/assets/337607260_1281717002421008_2037735765306753811_n.jpg)
 
+### Installing Damper Grommets
 Next; using M3 Rubber Dampers start pushing each LED into the dampers like so:
 ![](https://github.com/drolsen/r2-periscope-lighting/blob/master/assets/337642645_714867343767022_3792772655546986690_n.jpg)
 ![](https://github.com/drolsen/r2-periscope-lighting/blob/master/assets/330237637_755844602558149_2887679224350733266_n.jpg)
 ![](https://github.com/drolsen/r2-periscope-lighting/blob/master/assets/337076968_3467573620138446_7653698219763336375_n.jpg)
 ![](https://github.com/drolsen/r2-periscope-lighting/blob/master/assets/337446692_172143675710304_596749577539224145_n.jpg)
 
+### Trimming Legs & Wires
 Next, trim the legs of the LEDs to each be shorter but still leave one leg longer than the other to help indicate polarity.
+
 Once trimmed, connect one red and one black 2" jumper wire to each LED (please note mine are DIY, you should really consider ones in BOM above):
 ![](https://github.com/drolsen/r2-periscope-lighting/blob/master/assets/337430665_1330191880890299_2164580880244630802_n.jpg)
 
+### Installing
 Push the whole thing into each of the three holes. I found that rocking up and down works the best here, and to never twist.
+These dammpers are pretty thin rubber so its very important you have trimmed the brims off the LEDs prior to pushing these in or you will cut the rubber.
+Likewise, twisting motion will also cut the rubber so only rock them into place:
+
 ![](https://github.com/drolsen/r2-periscope-lighting/blob/master/assets/337527989_3113629652270110_7860070083218704774_n.jpg)
 ![](https://github.com/drolsen/r2-periscope-lighting/blob/master/assets/337577293_957165888985803_4228707793538416339_n.jpg)
 ![](https://github.com/drolsen/r2-periscope-lighting/blob/master/assets/338732983_586520080075125_6736982428985907376_n.jpg)
