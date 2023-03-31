@@ -1,4 +1,4 @@
-## Light Diffusing
+## Diffusing
 If after installing the lights you need additional help at diffusing hotspots from RGB pixels (Stubbs was here): 
 
 ![](https://github.com/drolsen/r2-periscope-lighting/raw/master/assets/336652210_146992861645513_2133253247922061453_n.jpg)
@@ -12,11 +12,11 @@ I then sanded the four squares to make them extra foggy and spreading out harsh 
 Install them as far away from the light source as possible and you should have a much better light diffusing surface:
 ![](https://github.com/drolsen/r2-periscope-lighting/raw/master/assets/336652988_1221817398455848_6877816285766562561_n.jpg)
 
-## Light Directing
+## Directing
 Next, we need to better direct the front top RGB LED pixels out the front holes of the periscope housing.
 I simply used short cut heat shrink tubing and installed them into the holes of the periscope housing:
 ![](https://github.com/drolsen/r2-periscope-lighting/raw/master/assets/336762101_140780122016754_2259027312010947617_n.jpg)
 
-## Light Blocking
+## Blocking & Isolating
 The Arduino has built in lights on the microcontroller that will bleed into the side lights if not blocked in some way.
 A popular way is to use some black fingernail polish (because its non-conductive) to paint the lights black and let dry.
