@@ -14,8 +14,9 @@ For uploading code, we are only focused on the Arduino's uploading pins:
 ![](https://github.com/drolsen/r2-periscope-lighting/raw/master/assets/336648805_155341664117025_93847598374509q8374_n.jpg)
 
 ## Connecting & Uploading
-There are two ways to upload code to the Arduino pro-mini.
+There are two ways to upload code to the Arduino pro-mini. I personally prefer the second option simply cause I never can seem to find my FTDI adapter. But hey, OPTIONS right!?
 
+### Connection Types
 - [FTDI Adapter](https://www.youtube.com/watch?v=tKCiNepc6_4)
 - [Using Arduino Mega or Uno as a uploader](https://www.youtube.com/watch?v=YPW29i6IIh0)
 
