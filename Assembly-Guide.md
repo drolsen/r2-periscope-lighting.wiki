@@ -148,9 +148,9 @@ Push the whole thing into each of the three holes. I found that rocking up and d
 ![](https://github.com/drolsen/r2-periscope-lighting/blob/master/assets/337577293_957165888985803_4228707793538416339_n.jpg)
 ![](https://github.com/drolsen/r2-periscope-lighting/blob/master/assets/338732983_586520080075125_6736982428985907376_n.jpg)
 
-Once you have all three round flat top RED LEDs with dampers installed in the back we simply connect each LED's wires up toe 5V/GND pins on the back of the PCB:
+Once you have all three round flat top RED LEDs with dampers installed in the back we simply connect each LED's wires up two 5V/GND pins on the back of the PCB:
 ![](https://github.com/drolsen/r2-periscope-lighting/blob/master/assets/337053296_767745125006024_4273821033584691869_n.jpg)
 
 
 ## Done!
-Now head over to code guide and seeing this in action!
+[Now lets head over to the code guide and see this in atcion!](https://github.com/drolsen/r2-periscope-lighting/wiki/Code-and-Communication-Guide)
