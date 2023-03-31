@@ -7,7 +7,7 @@ I recommend you read all guides prior to ordering and especially before assembly
 - [Ordering Guide](https://github.com/drolsen/r2-periscope-lighting/wiki/Ordering-PCBs)
 - [Assembly Guide](https://github.com/drolsen/r2-periscope-lighting/wiki/Assembly-Guide)
 - [Code & Communication Guide](https://github.com/drolsen/r2-periscope-lighting/wiki/Code-and-Communication-Guide)
-- [Light Diffusion, Guiding & Isolating](https://github.com/drolsen/r2-periscope-lighting/wiki/Light-Diffusion)
+- [Light Diffusion, Directing & Blocking](https://github.com/drolsen/r2-periscope-lighting/wiki/Light-Diffusion)
 
 If you have any [questions or issues](https://github.com/drolsen/r2-periscope-lighting/issues), feel free to use the repo's [issues](https://github.com/drolsen/r2-periscope-lighting/issues) page to send me an issue and I'll get back to you as soon as possible.
 
