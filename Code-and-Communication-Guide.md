@@ -25,8 +25,8 @@ Both methods require you to make sure you have Pro-mini selected in Arduino IDE 
 Hold down the reset button of the Arduino pro-mini while the code is compiling; once you see it say "uploading" release the reset button and you should see code starting to upload. 
 
 ## Options
-If you haven't already seen, at the top of the `.ino` Arduino code file you downloaded, there are a bunch of options such as speeds, default mode, communication type, colors etec. Feel free to tweak the code to your liking and upload alterations till your hearts content.
-
+If you haven't already seen, at the top of the [`.ino` Arduino code file](https://github.com/drolsen/r2-periscope-lighting/tree/master/PeriscopeLightsCode) you downloaded, there are a bunch of options such as speeds, default mode, communication type, colors etc. 
+Feel free to tweak the code to your liking and upload alterations till your hearts content.
 
 Option | Type | Description | Values
 --- | --- | --- | ---
@@ -48,7 +48,9 @@ Option | Type | Description | Values
 
 #### COMTYPE
 
-Original IA periscope boards and newer uppity spinner boards use a ABC communication type that is a 8 bit binary solution where pulling down A, B or C pin down to ground requests one or another light sequence. Here is the pin grounding combinations if needed:
+Original IA periscope boards and newer uppity spinner boards use a ABC communication type that is a 8 bit binary solution where pulling down A, B or C pin down to ground requests one or another light sequence. 
+
+Here is the pin grounding combinations if needed:
 
 A | B | C | Sequence
 --- | --- | --- | ---
@@ -61,7 +63,10 @@ A | B | C | Sequence
 0 | 0 | 1 | Dagobah Lights
 0 | 0 | 0 | Sparkel Lights
 
-Alternative communication is RX/TX communication which allows you to send commands to the lights. Please note that when using RX/TX COMTYPE, the A and B pin on back PCB turns into RX & TX. Here is a list of RX/TX commands:
+Alternative communication is RX/TX communication which allows you to send commands to the lights. 
+(Please note that when using RX/TX COMTYPE, the A and B pin on back PCB turns into RX & TX.) 
+
+Here is a list of RX/TX commands:
 
 Command | Sequence
 --- | ---
@@ -74,3 +79,6 @@ Command | Sequence
 :PL7 | Dagobah Lights
 :PL8 | Sparkel Lights
 :PL9 | Full On (Debug)
+
+### Light Diffuse
+Once ready and happy with code, I recommend you next move onto the [final guide about light diffusion](https://github.com/drolsen/r2-periscope-lighting/wiki/Light-Diffusion), directing & blocking while running in periscope housing.
