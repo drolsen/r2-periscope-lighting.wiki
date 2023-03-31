@@ -32,7 +32,7 @@ Option | Type | Description | Values
 --- | --- | --- | ---
 `MODE` | Byte | Defines which of the 8 lighting sequences you would like the light kit to use by default when starting up. | 1 through 10
 `COMTYPE` | Byte | Defines if you will be sending commands to the lights using legacy ABC pins, or RX/TX pins. | 0 for ABC, or 1 for RX/TX
-`BRIGHTNESS` | Int | Defines how bright you want the RGB leds to be. | 0 through 255
+`BRIGHTNESS` | Int | Defines how bright you want the RGB LEDs to be. | 0 through 255
 
 #### MODE
 * 1 = FullCycle 
@@ -80,5 +80,5 @@ Command | Sequence
 :PL8 | Sparkel Lights
 :PL9 | Full On (Debug)
 
-### Light Diffuse
+### Done
 Once ready and happy with code, I recommend you next move onto the [final guide about light diffusion](https://github.com/drolsen/r2-periscope-lighting/wiki/Light-Diffusion), directing & blocking while running in periscope housing.
