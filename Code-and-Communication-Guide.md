@@ -27,7 +27,7 @@ Defines how bright you want the RGB leds to be. A max of 255 is full bright, 0 i
 
 ### COMTYPE
 Defines if you will be sending commands to the lights using legacy ABC pins, or RX/TX pins.
-Note: If you are going to be using RX/TX communication, the lightkit is anticipating a simple 1 - 9 number to change sequences. If you are using ABC pins, its expected a larger system for the lifter will be maintaining the grounding of these pins to change sequences.
+Note: If you are going to be using RX/TX communication, the light kit is anticipating a simple 1 - 9 number to change sequences. If you are using ABC pins, its expected a larger system for the lifter will be maintaining the grounding of these pins to change sequences.
 
 ### MODE
 Defines which of the 8 lighting sequences you would like the light kit to use by default when starting up.
