@@ -21,3 +21,23 @@ Hold down the reset button of the Arduino pro-mini while the code is compiling; 
 
 ## Options
 If you haven't already seen, at the top of the `.ino` Arduino code file you downloaded, there are a bunch of options such as speeds, default mode, communication type, colors etec. Feel free to tweak the code to your liking and upload alterations till your hearts content.
+
+### Brightness
+Defines how bright you want the RGB leds to be. A max of 255 is full bright, 0 is off.
+
+### COMTYPE
+Defines if you will be sending commands to the lights using legacy ABC pins, or RX/TX pins.
+
+### MODE
+Defines which of the 8 lighting sequences you would like the light kit to use by default when starting up.
+* 1 = FullCycle 
+* 2 = FullOff 
+* 3 = ObiWanLights 
+* 4 = YodaLights 
+* 5 = SithLights
+* 6 = SearchLights 
+* 7 = DagobahLights 
+* 8 = SparkelLights 
+* 9 = FullOn 
+* 10 = COM Debug (Left, center and right sides will light up based on ABC pin grounding)
+
