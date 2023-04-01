@@ -84,9 +84,11 @@ Command | Sequence
 
 ## Fixed Mode
 If you happen to only want to run one or another light mode consistently, devoid of any communication to change the modes.
-You will want to set `COMTYPE = 1` and keep it under RX/TX to avoid the default state of `1, 1, 1` (aka full cycle mode) across ABC pins are by default with nothing plugged in. Under RX/TX COMTYPE, simply set your `MODE` number in code and upload.
+You will want to set `COMTYPE = 1` and keep it under RX/TX to avoid being subjected to the default state of ABC pin's `1, 1, 1` (aka full cycle mode) state while nothing is plugged in to them. 
 
-Please note that this route means you will be responsible for creating your own custom solution around being able to turn on and off the lights via power upstream from the lights.
+Under RX/TX COMTYPE, simply set your `MODE` number in code and upload.
+
+(Please note that this route means you will be responsible for creating your own custom solution around being able to turn on and off the lights via power upstream from the lights.)
 
 ## Done
 Once ready and happy with code, I recommend you next move onto the [final guide about light diffusion](https://github.com/drolsen/r2-periscope-lighting/wiki/Light-Diffusion), directing & blocking while running in periscope housing.
