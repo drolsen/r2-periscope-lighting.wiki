@@ -7,13 +7,12 @@ Once you have your PCB's in hand its time to start assembling a kit.
 ![](https://github.com/drolsen/r2-periscope-lighting/blob/master/assets/336858418_887466352534189_1731890954181260684_n.jpg)
 
 You will need the following:
-
+- 1x - R-Series Periscope housing
 - 11x - [Standard 2.54mm pitch 90 degree pin headers](https://www.amazon.com/Uxcell-a15062500ux0349-Single-40-pin-Breadboard/dp/B01461DQ6S/+right+angle%2Cindustrial%2C138&sr=1-9)
 - 22x - [smaller 2mm pitch 90 degree pin headers](https://www.amazon.com/dp/B099J6SGN7)
 - 6x - [Square 2mm x 7mm leds](https://www.mouser.com/ProductDetail/749-R7HD)
 - 3x - [Standard 5mm flat top red leds](https://lighthouseleds.com/5mm-diffused-flat-top-led-red-ultra-bright.html)
 - 1x - [Arduino pro-mini](https://www.amazon.com/gp/product/B00E87VWQW)
-- 1x - [R-Series Periscope housing](https://www.thingiverse.com/thing:3580234)
 - 3x - [Female to Female Black 2" Jumper Wires](https://www.digikey.com/en/products/detail/pololu-corporation/3830/10451000)
 - 3x - [Female to Female Red 2" Jumper Wires](https://www.digikey.com/en/products/detail/pololu-corporation/3832/10451001)
 - 3x - [M3 Rubber Damper](https://www.amazon.com/dp/B071RP443J)
@@ -42,7 +41,8 @@ After you are done cleaning up all the edges we can proceed with the assembly.
 
 ## Back PCB
 We will start by mounting our Arduino pro mini microcontroller to the back PCB.
-Take the 17 individual broken up 2.5mm pitch pin headers, and drop them into the back PCB through holes like so:
+Take the pins that came with your Arduino(s), and break up 17 individual pins. 
+Then drop the 17 individually broken up pins into the back PCB through holes like so:
 ![](https://github.com/drolsen/r2-periscope-lighting/blob/master/assets/336646238_229451316157610_1500926734936999446_n.jpg)
 
 Next, take our Arduino pro min and drop it on top the pins like so:
