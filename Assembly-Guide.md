@@ -41,7 +41,9 @@ After you are done cleaning up all the edges we can proceed with the assembly.
 
 ## Back PCB
 We will start by mounting our Arduino pro mini microcontroller to the back PCB.
+
 Take the pins that came with your Arduino(s), and break up 17 individual pins. 
+
 Then drop the 17 individually broken up pins into the back PCB through holes like so:
 ![](https://github.com/drolsen/r2-periscope-lighting/blob/master/assets/336646238_229451316157610_1500926734936999446_n.jpg)
 
