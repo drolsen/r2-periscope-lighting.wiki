@@ -87,6 +87,9 @@ Using 2mm pitch 90 degree pin headers, breakout two rows of 5 pins, and two rows
 Next we will start soldering the pins to the side PCBs, then solder to the sides to the back PCB like so:
 ![](https://github.com/drolsen/r2-periscope-lighting/blob/master/assets/330140581_1176772722986566_4878100854022843440_n.jpg)
 
+Give our PCB a final haircut (again carefully making sure you don't twist or bend pins as you cut):
+![](https://github.com/drolsen/r2-periscope-lighting/blob/master/assets/336974737_1384300059000098_4011215609476208007_n.jpg)
+
 Please note that I do use a few daps of super glue to hold the sides in place while soldering them to the back PCB. 
 I would recommend you do this as well, as it adds needed rigidity to the overall structure of the lights once completed.
 
@@ -108,13 +111,11 @@ Typically the longer leg of the two is positive, while the shorter leg is negati
 
 Once you have this pattern completed in the correct polarity for each LED, I would recommend using a small rubber band for hair to hold the LEDs together as a group while you solder them onto the front PCB. If it helps, superglue to hold the pattern down to the front PCB also works, however while solder it will release fumes that will make chopping onions feel like a walk in the park.. so be careful!
 
-Next, we soldering the front PCB on to the sides & back completing our final shape. 
+Lastly, we soldering the front PCB on to the sides & back completing our final shape. 
 I here as well used super glue to hold front in place while soldering add needed rigidity to the over all shape once completed:
 ![](https://github.com/drolsen/r2-periscope-lighting/blob/master/assets/336612819_212626751346607_8498144002809746139_n.jpg)
 ![](https://github.com/drolsen/r2-periscope-lighting/blob/master/assets/336674563_130055486537326_960620624127797083_n.jpg)
 
-Give our PCB a final haircut (again carefully making sure you don't twist or bend pins as you cut):
-![](https://github.com/drolsen/r2-periscope-lighting/blob/master/assets/336974737_1384300059000098_4011215609476208007_n.jpg)
 
 ## Protecting PCB & Spacers
 The front red square LEDs are much longer than the front hole they will be sticking through. If light PCB is push all the way forward when in housing, these red square LEDs will stick out too far. Further more, and most importantly the front PCB has exposed pins that if it makes contact with metal housing, will short out very quick. We can solve both issues easy:
