@@ -82,7 +82,7 @@ Once done, give these pins a haircut as well.
 
 **Its very important you pay very close attention to how I have the pins oriented in the picture above. One set has the longer sets going through the holes, while the other set has shorter legs. Please be mindful of this on both sides as it is very intentional and will mess alignment up when joining sides together if not done correctly!**
 
-## Power/COM/LED BACK PCB Pins
+## Power/COM & LED Pins (Back PCB)
 Only after you have attached the sides to the back, do we want to return to the back PCB and solder in the remaining pins for power, coms and back red leds.
  
 Using more of the 2.5mm pitch 90 degree pin headers, we will solder in the remaining back PCB's pins found at the top (pins should be aiming down).
