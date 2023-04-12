@@ -73,7 +73,19 @@ Now that we have all the standoffs for each pin removed AND soldered on our prog
 Now turning over the back PCB, you will want to finally solder the pins and Arduino to this back PCB.
 ![](https://github.com/drolsen/r2-periscope-lighting/blob/master/assets/336676215_763743515095781_526933514709805942_n.jpg)
 
-Next, using more of the 2.5mm pitch 90 degree pin headers, we will solder in the remaining back PCB's pins found at the top (pins should be aiming down).
+## Side PCBs
+Ok, next we will want to install our corner pin headers to our side PCBs.
+Using 2mm pitch 90 degree pin headers, breakout two rows of 5 pins, and two rows of 6 pins and solder them respectively onto the side PCBs like so:
+![](https://github.com/drolsen/r2-periscope-lighting/blob/master/assets/337131278_3404263986559335_6530123598595243677_n.jpg)
+![](https://github.com/drolsen/r2-periscope-lighting/blob/master/assets/337437426_1242780033338704_8607743882371158958_n.jpg)
+Once done, give these pins a haircut as well.
+
+**Its very important you pay very close attention to how I have the pins oriented in the picture above. One set has the longer sets going through the holes, while the other set has shorter legs. Please be mindful of this on both sides as it is very intentional and will mess alignment up when joining sides together if not done correctly!**
+
+## Back PCB Pins
+Only after you have attached the sides to the back, do we want to return to the back PCB and solder in the remaining pins for power, coms and back red leds.
+ 
+Using more of the 2.5mm pitch 90 degree pin headers, we will solder in the remaining back PCB's pins found at the top (pins should be aiming down).
 ![](https://github.com/drolsen/r2-periscope-lighting/blob/master/assets/337606039_520542230283870_7820957651189155970_n.jpg)
 ![](https://github.com/drolsen/r2-periscope-lighting/blob/master/assets/336978709_178584938370956_5981600598084434066_n.jpg)
 
@@ -81,14 +93,6 @@ These pins are for back RED LEDs and our main power / communication once done.
 
 And finally we give our back PCB a haircut (carefully as to not twist or bend pins while cutting):
 ![](https://github.com/drolsen/r2-periscope-lighting/blob/master/assets/336802224_611826760356297_9049021178184410833_n.jpg)
-
-## Side PCBs
-Ok, next we will want to install our corner pin headers to our side PCBs.
-Using 2mm pitch 90 degree pin headers, breakout two rows of 5 pins, and two rows of 6 pins and solder them respectively onto the side PCBs like so:
-![](https://github.com/drolsen/r2-periscope-lighting/blob/master/assets/337131278_3404263986559335_6530123598595243677_n.jpg)
-![](https://github.com/drolsen/r2-periscope-lighting/blob/master/assets/337437426_1242780033338704_8607743882371158958_n.jpg)
-
-**Its very important you pay very close attention to how I have the pins oriented in the picture above. One set has the longer sets going through the holes, while the other set has shorter legs. Please be mindful of this on both sides as it is very intentional and will mess alignment up when joining sides together if not done correctly!**
 
 ## Front PCB
 Using our square RED LEDs and our front PCB, we want to layout a pattern like so:
